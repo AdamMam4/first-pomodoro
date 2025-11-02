@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="pomodoro.css" />
+    <title>Pomodoro</title>
+  </head>
+  <body>
+    <div id="container">
+      <h1 id="title">Pomodoro</h1>
+      <div id="timer-display">
+        <div id="minutes"></div>
+        :
+        <div id="seconds"></div>
+      </div>
+      <div id="buttons">
+        <button id="start-button" onclick="StartTimer()">Start</button>
+        <button id="stop-button" onclick="StopTimer()">Stop</button>
+        <button id="reset-button" onclick="ResetTimer()">Reset</button>
+      </div>
+    </div>
+    <script src="pomodoro.js"></script>
+  </body>
+</html>
